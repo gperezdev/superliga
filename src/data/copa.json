@@ -26,7 +26,7 @@
                 {
                     "title": "Semifinal 2",
                     "teams": ["David Díez - Fran Domínguez", "Albert Doblas - Akos Szabo"],
-                    "results": [[null, null, null], [null, null, null]]
+                    "results": [[6, 6, null], [2, 3, null]]
                 }
             ]
         },
@@ -35,7 +35,7 @@
             "matches": [
                 {
                     "title": "Final",
-                    "teams": ["Semis 1 Ganador", "Semis 2 Ganador"],
+                    "teams": ["Semis 1 Ganador", "David Díez - Fran Domínguez"],
                     "results": [[null, null, null], [null, null, null]]
                 }
             ]

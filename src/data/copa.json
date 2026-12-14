@@ -21,7 +21,7 @@
                 {
                     "title": "Semifinal 1",
                     "teams": ["Joaquín Sánchez - Martín Cabello", "Gerard Pérez - Roberto De la Gala"],
-                    "results": [[null, null, null], [null, null, null]]
+                    "results": [[6, 2, 1], [2, 6, 6]]
                 },
                 {
                     "title": "Semifinal 2",
@@ -35,7 +35,7 @@
             "matches": [
                 {
                     "title": "Final",
-                    "teams": ["Semis 1 Ganador", "David Díez - Fran Domínguez"],
+                    "teams": ["Gerard Pérez - Roberto De la Gala", "David Díez - Fran Domínguez"],
                     "results": [[null, null, null], [null, null, null]]
                 }
             ]

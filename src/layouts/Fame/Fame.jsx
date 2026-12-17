@@ -20,7 +20,7 @@ export const Fame = () => {
                         <div className={styles['card']}>
                             <img src={trophy} alt='Trofeo' />
                             <p>G. Pérez / R. De la Gala</p>
-                            <p>CAMPEONES COPA</p>
+                            <p>CAMPEONES DE COPA</p>
                         </div>
                     </div>
                 </div>
@@ -30,12 +30,12 @@ export const Fame = () => {
                         <div className={styles['card']}>
                             <img src={trophy} alt='Trofeo' />
                             <p>A. Pereira</p>
-                            <p>CAMPÉON LIGA</p>
+                            <p>CAMPÉON DE LIGA</p>
                         </div>
                         <div className={styles['card']}>
                             <img src={trophy} alt='Trofeo' />
                             <p>A. Pereira / A. Cristóbal</p>
-                            <p>CAMPEONES PLAY-OFF</p>
+                            <p>CAMPEONES DE PLAY-OFF</p>
                         </div>
                     </div>
                 </div>

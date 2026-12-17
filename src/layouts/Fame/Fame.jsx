@@ -15,6 +15,16 @@ export const Fame = () => {
             <div className={styles['wrapper']}>
                 <h1 className={styles['title']}>HALL OF FAME</h1>
                 <div className={styles['season_winners']}>
+                    <h2>TEMP. 26-27</h2>
+                    <div className={styles['winners']}>
+                        <div className={styles['card']}>
+                            <img src={trophy} alt='Trofeo' />
+                            <p>G. Pérez / R. De la Gala</p>
+                            <p>CAMPEONES COPA</p>
+                        </div>
+                    </div>
+                </div>
+                <div className={styles['season_winners']}>
                     <h2>TEMP. 25-26</h2>
                     <div className={styles['winners']}>
                         <div className={styles['card']}>
